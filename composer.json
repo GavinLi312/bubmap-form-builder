@@ -1,0 +1,31 @@
+{
+    "$schema": "https://getcomposer.org/schema.json",
+    "name": "bubmap/form-builder",
+    "description": "Admin-managed forms with a shared schema, public submissions and entry lists for Laravel applications.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "inertiajs/inertia-laravel": "^3.8",
+        "laravel/framework": "^13.0",
+        "php": "^8.2",
+        "spatie/laravel-data": "^4.20",
+        "spatie/laravel-query-builder": "^6.4",
+        "spatie/laravel-sluggable": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Bubmap\\FormBuilder\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bubmap\\FormBuilder\\FormBuilderServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
